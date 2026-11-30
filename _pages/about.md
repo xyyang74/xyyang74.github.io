@@ -9,15 +9,16 @@ redirect_from:
 ---
 
 # About Me {#about-me}
-I am a Ph.D. candidate in Cognitive Neuroscience at Peking University, expecting to graduate in June 2026. I received my B.S. in Cognitive Psychology from Peking University in 2020 and subsequently entered the doctoral program under the supervision of Prof. Fang Fang.  
-My current research centers on two main domains:  
-1. Visual learning and plasticity, with a particular focus on wakeful consolidation and modulation (tDCS, repetitive visual stimulations)  
-2. Visual spatial attention, including visual search, multiple object tracking, and neuromodulation (HD-tDCS, tACS)    
+I received my Ph.D. in Cognitive Neuroscience in 2026 and my B.S. in Cognitive Psychology in 2020, both from Peking University and under the supervision of Prof. Fang Fang.  
+My **current** research centers on the neural mechanisms of memory encoding and reactivation for natural scene images. I am particularly interested in how visual experiences are encoded into distributed neural representations and especially how these representations are reinstated during spontaneous reactivation and this can be decoded in real time. By integrating neuroimaging, electrophysiology, computational modeling, and non-invasive brain stimulation, I aim to develop closed-loop neuromodulation approaches that detect and selectively modulate memory-related neural states to enhance learning and memory in complex, naturalistic settings. (This is my long-term vision—still very much a work in progress, with plenty left to learn and explore!)
+My **past** research centered on two main domains:  
+1. Visual learning and plasticity, with a particular focus on wakeful reactivation/consolidation and modulation;  
+2. Visual spatial attention, including visual search, multiple object tracking, and neuromodulation.    
  
 To address these topics, I employ a multimodal methodological approach encompassing fMRI, MRS, EEG/MEG, pupillometry, psychophysics, transcranial electrical stimulation (tES), and computational modeling.
 
 <div align="center">
-  <span style="color:var(--global-shocktext-color); font-size:24px;">★Seeking postdoctoral opportunities!★</span>
+  <span style="color:var(--global-shocktext-color); font-size:24px;">★Seeking postdoctoral opportunities starting early 2028!★</span>
   <div style="color:var(--global-shocktext-color); font-size:19px;">(😉Anywhere on this planet — curious to explore collaborations across the globe🌍)</div>
 </div>
 
@@ -56,12 +57,13 @@ To address these topics, I employ a multimodal methodological approach encompass
 - He, Q., **Yang, X.-Y.**, Zhao, D. & Fang, F†. Enhancement of visual perception by combining transcranial electrical stimulation and visual perceptual training. *Medical Review 2*, 271-284, (2022).[[link]](<https://www.degruyterbrill.com/document/doi/10.1515/mr-2022-0010/html>)
 
 ## In Preparation
-- Bi, K.#, **Yang, X.-Y.#**, Fang, F.† Causal role of the right superior parietal lobule in mental effort during multiple object tracking: insights from fMRI, pupillometry, and HD-tDCS.
+- Bi, K.#, Fan, W., Gong, X., Liu, C., Chen, L., Fang, F., **Yang, X.-Y.†** Neural mechanisms and targeted enhancement of visual tracking: converging fMRI and HD-tDCS evidence for a specialized role of the right superior parietal lobule. <u>(Under review)...</u>.
 - He, Q.#, **Yang, X.-Y.#**, Zhu, X. #, Fang, F.† The effect of tDCS on wakeful consolidation is mediated by the sleep-wake cycle.
-- Bi, K.\#, **Yang, X.-Y.\#**, Chen, L., Fang, F.† A comprehensive investigation on HD-tES effect on visual search in static scenes and underlying mechanisms.  
+- Bi, K.\#, Chen, L., Fang, F., **Yang, X.-Y.†** A comprehensive investigation on HD-tES effect on visual search in static scenes.  
 (\# Equal contribution; † Corresponding Author)
 
 ## Conference
+- Annual Meeting of the Society for Neuroscience (SFN 2026). "Reliable image-specific EEG dynamics support predictive encoding and decoding of natural scene images from limited data"
 - Annual Meeting of the Society for Neuroscience (SFN 2025). "Causal contribution of the right superior parietal lobule to mental effort in shaping multiple object tracking performance"
 - Annual Meeting of the Vision Science Society (VSS 2025). "Hebbian plasticity in a recurrent network model explains enhanced wakeful consolidation via repetitive sensory stimulation"
 - Annual Meeting of the Organization of Human Brain Mapping (OHBM 2024). "10-Hz Flicker Boosts Early Consolidation of Visual Perceptual Learning via Augmented Glx/GABA Ratio."
@@ -80,12 +82,12 @@ Teaching Assistant: *General Psychology, Frontiers in Psychological Sciences, Bi
 
 
 # Selected Honors
+- Honored Graduate, PKU 2026, 2020
 - Merit Student, PKU 2024, 2023, 2019
 - China Industrial Bank Scholarship 2024
 - The Presidential Scholarship, PKU 2023
 - Grad Student Presentation Award of the Annual Conference of the Psychological Committee of China 2022
 - Weiming Scholar 2020
-- Honored Graduate, PKU 2020
 - Departmental Scholarship, School of Psychological and Cognitive Sciences, PKU 2020
 - University Scholarship, PKU 2019
 - Education Abroad Program Scholarship, PKU 2019
@@ -93,19 +95,15 @@ Teaching Assistant: *General Psychology, Frontiers in Psychological Sciences, Bi
 - May 4th Scholarship, PKU 2018
 
 # Portfolio (Selected Unpublished Work) {#portfolio}
-## Frequency-dependent photic modulation of wakeful consolidation
-> In this study, we found that 10-Hz repetitive visual stimulation after training on an orientation discrimination task facilitated wakeful consolidation, accompanied by augmented early visual potentials and increased visual cortical excitation, supportive of the potentiation hypothesis. By simulating Hebbian plasticity (i.e., potentiation) in a minimalistic recurrent network model of the human visual cortex, behavioral and neurochemical results were quantatatively replicated.  
-> <img src="/images/portfolio_RVS.png" alt="portfolio figure" style="width:100%; height:auto;">
-
-<br>
-
 ## Causal contribution of the right superior parietal lobule to effortful attention allocation in shaping multiple object tracking performance
 > In this study, we showed that increasing objective tracking load increased pupil size (subjective mental effort), mediated by increased BOLD responses in the right superior parietal lobule (rSPL). Anodal high-definition transcranial direct current stimulation (a-HD-tDCS) over rSPL increased tracking accuracy, mediated by increased the pupil size during tracking. By combining HD-tDCS and mediation analyses, we identified a causal role of rSPL in mental effort shaping visual tracking performance.
 > <img src="/images/portfolio_MOT.png" alt="portfolio figure" style="width:100%; height:auto;">  
 
+## Predictive encoding, decoding, and feature reconstruction of natural scene images from limited data
+> In this study, we ....
 
 # CV {#cv}
-[My CV (Ver. 202511)](/files/XinyueYang_CV_short_202511.pdf)
+[My CV (Ver. 202611)](/files/XinyueYang_CV_202611.pdf)
 
 # Outside the Lab {#outside-lab}
 Outside of the lab, I enjoy swimming for relaxation, playing tennis for both exercise and a bit of competition, and hiking to explore new landscapes and recharge in nature. (Animal lovers, [click here](/gallery/)🐾)
