@@ -10,10 +10,10 @@ redirect_from:
 
 # About Me {#about-me}
 I received my Ph.D. in Cognitive Neuroscience in 2026 and my B.S. in Cognitive Psychology in 2020, both from Peking University and under the supervision of Prof. Fang Fang.  
+
 My **current** research centers on the neural mechanisms of memory encoding and reactivation for natural scene images. I am particularly interested in how visual experiences are encoded into distributed neural representations and especially how these representations are reinstated during spontaneous reactivation and this can be decoded in real time. By integrating neuroimaging, electrophysiology, computational modeling, and non-invasive brain stimulation, I aim to develop closed-loop neuromodulation approaches that detect and selectively modulate memory-related neural states to enhance learning and memory in complex, naturalistic settings. (This is my long-term vision—still very much a work in progress, with plenty left to learn and explore!)
-My **past** research centered on two main domains:  
-1. Visual learning and plasticity, with a particular focus on wakeful reactivation/consolidation and modulation;  
-2. Visual spatial attention, including visual search, multiple object tracking, and neuromodulation.    
+
+My **past** research centered on two main domains:  1. Visual learning and plasticity, with a particular focus on wakeful reactivation/consolidation and modulation;  2. Visual spatial attention, including visual search, multiple object tracking, and neuromodulation.    
  
 To address these topics, I employ a multimodal methodological approach encompassing fMRI, MRS, EEG/MEG, pupillometry, psychophysics, transcranial electrical stimulation (tES), and computational modeling.
 
