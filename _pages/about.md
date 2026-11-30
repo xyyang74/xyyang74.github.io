@@ -100,7 +100,9 @@ Teaching Assistant: *General Psychology, Frontiers in Psychological Sciences, Bi
 > <img src="/images/portfolio_MOT.png" alt="portfolio figure" style="width:100%; height:auto;">  
 
 ## Predictive encoding, decoding, and feature reconstruction of natural scene images from limited data
-> In this study, we ....
+> In this study, we test whether a Gifford-style encoding framework can reliably predict image-evoked EEG, identify shared and subject-specific components, and use shared structure to improve image encoding, decoding, and feature-level reconstruction from limited data.
+> <img src="/images/sfnposter2026.jpg" alt="portfolio figure" style="width:100%; height:auto;">
+
 
 # CV {#cv}
 [My CV (Ver. 202611)](/files/XinyueYang_CV_202611.pdf)
