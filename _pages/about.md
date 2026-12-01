@@ -11,7 +11,7 @@ redirect_from:
 # About Me {#about-me}
 I received my Ph.D. in Cognitive Neuroscience in 2026 and my B.S. in Cognitive Psychology in 2020, both from Peking University and under the supervision of Prof. Fang Fang.  
 
-My **current** research centers on the neural mechanisms of memory encoding and reactivation for natural scene images. I am particularly interested in how visual experiences are encoded into distributed neural representations and especially how these representations are reinstated during spontaneous reactivation and this can be decoded in real time. By integrating neuroimaging, electrophysiology, computational modeling, and non-invasive brain stimulation, I aim to develop closed-loop neuromodulation approaches that detect and selectively modulate memory-related neural states to enhance learning and memory in complex, naturalistic settings. (This is my long-term vision—still very much a work in progress, with plenty left to learn and explore!)
+My **current** research focuses on the neural mechanisms of memory encoding and reactivation for natural scene images. I am particularly interested in how visual experiences are transformed into distributed neural representations, how these representations are spontaneously reinstated, and whether such reactivation can be detected and decoded in real time. By combining neuroimaging, electrophysiology, computational modeling, and non-invasive brain stimulation, I aim to develop closed-loop neuromodulation approaches that identify and selectively modulate memory-related neural states to support learning and memory in complex, naturalistic settings. (This is my long-term vision—still very much a work in progress, with plenty left to learn and explore!)
 
 My **past** research centered on two main domains:  1. Visual learning and plasticity, with a particular focus on wakeful reactivation/consolidation and modulation;  2. Visual spatial attention, including visual search, multiple object tracking, and neuromodulation.    
  
@@ -19,7 +19,7 @@ To address these topics, I employ a multimodal methodological approach encompass
 
 <div align="center">
   <span style="color:var(--global-shocktext-color); font-size:24px;">★Seeking postdoctoral opportunities starting early 2028!★</span>
-  <div style="color:var(--global-shocktext-color); font-size:19px;">(😉Anywhere on this planet — curious to explore collaborations across the globe🌍)</div>
+  <div style="color:var(--global-shocktext-color); font-size:19px;">(😉I am especially excited to connect with groups using <strong>human intracranial electrophysiology, single-neuron recordings, BCI, and closed-loop neuromodulation</strong> to address fundamental questions in cognition.🌍)</div>
 </div>
 
 <dl class="info-inline">
@@ -40,7 +40,7 @@ To address these topics, I employ a multimodal methodological approach encompass
 ## Research Interests
 
 **Currently engaged in:**
-- Visual learning/plasticity, attention mechanisms
+- Visual learning/memory/plasticity, attention mechanisms
 - Neuromodulation and computational modeling of visual processes
 
 **Also excited to extend this to:**
@@ -57,7 +57,7 @@ To address these topics, I employ a multimodal methodological approach encompass
 - He, Q., **Yang, X.-Y.**, Zhao, D. & Fang, F†. Enhancement of visual perception by combining transcranial electrical stimulation and visual perceptual training. *Medical Review 2*, 271-284, (2022).[[link]](<https://www.degruyterbrill.com/document/doi/10.1515/mr-2022-0010/html>)
 
 ## In Preparation
-- Bi, K.#, Fan, W., Gong, X., Liu, C., Chen, L., Fang, F., **Yang, X.-Y.†** Neural mechanisms and targeted enhancement of visual tracking: converging fMRI and HD-tDCS evidence for a specialized role of the right superior parietal lobule. <u>(Under review)...</u>.
+- Bi, K.#, Fan, W., Gong, X., Liu, C., Chen, L., Fang, F., **Yang, X.-Y.†** Neural mechanisms and targeted enhancement of visual tracking: converging fMRI and HD-tDCS evidence for a specialized role of the right superior parietal lobule. <u>(Under review)</u>.
 - He, Q.#, **Yang, X.-Y.#**, Zhu, X. #, Fang, F.† The effect of tDCS on wakeful consolidation is mediated by the sleep-wake cycle.
 - Bi, K.\#, Chen, L., Fang, F., **Yang, X.-Y.†** A comprehensive investigation on HD-tES effect on visual search in static scenes.  
 (\# Equal contribution; † Corresponding Author)
